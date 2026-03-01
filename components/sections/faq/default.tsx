@@ -1,8 +1,3 @@
-import Link from "next/link";
-import { ReactNode } from "react";
-
-import { siteConfig } from "@/config/site";
-
 import {
   Accordion,
   AccordionContent,
@@ -11,160 +6,56 @@ import {
 } from "../../ui/accordion";
 import { Section } from "../../ui/section";
 
-interface FAQItemProps {
-  question: string;
-  answer: ReactNode;
-  value?: string;
-}
+const faqItems = [
+  {
+    question: "How does Wags work?",
+    answer:
+      "Wags is a Claude plugin — a bundle of skills and commands that are accessible in your Claude sessions. Once installed, it's available in Claude Desktop, Cowork, and Claude Code. There's no separate server or API: Wags runs entirely inside your Claude session and adds domain knowledge that Claude can load on demand. Your data stays in your session; Wags doesn't send anything elsewhere.",
+  },
+  {
+    question: "How does /wags-remember work?",
+    answer:
+      "When you tell Wags to remember something, it analyzes what you're teaching it and classifies it as the right type of component — a skill for domain knowledge, a command for repeatable workflows, or a behavioral rule for automatic checks. It then validates your input against its financial domain expertise, asks smart follow-up questions to fill in gaps, and encodes the result using Anthropic's best practices for building persistent Claude components.",
+  },
+  {
+    question: "How does /wags-whats-new work?",
+    answer:
+      "/wags-whats-new is the single entry point for discovery — plugins, tools, and AI developments relevant to hedge fund workflows. It uses a three-layer approach: curated catalogs first (plugin assessments, newsletters, open-source tools), then live search (plugin registry, web) when needed, with everything filtered for relevance to your question.",
+  },
+  {
+    question: "How often do updates to Wags get released?",
+    answer:
+      "The Hedgineer team updates Wags periodically, with new releases typically every week. Each release can add or refine skills, commands, and curated discovery content so Wags stays useful as the ecosystem and your workflow evolve.",
+  },
+  {
+    question: "How can I submit feedback to the Hedgineer team?",
+    answer:
+      "The team welcomes feedback. It's what helps us make Wags better! Open a pull request on GitHub for direct code or documentation changes, or email wags@hedgineer.io with bug reports, enhancement ideas, or workflow suggestions.",
+  },
+];
 
-interface FAQProps {
-  title?: string;
-  items?: FAQItemProps[] | false;
-  className?: string;
-}
-
-export default function FAQ({
-  title = "Questions and Answers",
-  items = [
-    {
-      question:
-        "Why building a great landing page is critical for your business?",
-      answer: (
-        <>
-          <p className="text-muted-foreground mb-4 max-w-[640px] text-balance">
-            In today&apos;s AI-driven world, standing out is harder than ever.
-            While anyone can build a product, a professional landing page makes
-            the difference between success and failure.
-          </p>
-          <p className="text-muted-foreground mb-4 max-w-[640px] text-balance">
-            Launch UI helps you ship faster without compromising on quality.
-          </p>
-        </>
-      ),
-    },
-    {
-      question: "Why use Launch UI instead of a no-code tool?",
-      answer: (
-        <>
-          <p className="text-muted-foreground mb-4 max-w-[600px]">
-            No-code tools lock you into their ecosystem with recurring fees and
-            limited control. They often come with performance issues and make it
-            difficult to integrate with your product.
-          </p>
-          <p className="text-muted-foreground mb-4 max-w-[600px]">
-            You can&apos;t even change your hosting provider and basic things
-            like web analytics come as extra costs and paid add-ons.
-          </p>
-          <p className="text-muted-foreground mb-4 max-w-[600px]">
-            What might seem like a convenient solution today could paint you
-            into a corner tomorrow, limiting your ability to scale and adapt.
-            Launch UI gives you full control of your code while maintaining
-            professional quality.
-          </p>
-        </>
-      ),
-    },
-    {
-      question:
-        "How Launch UI is different from other components libraries and templates?",
-      answer: (
-        <>
-          <p className="text-muted-foreground mb-4 max-w-[580px]">
-            Launch UI stands out with premium design quality and delightful
-            touches of custom animations and illustrations.
-          </p>
-          <p className="text-muted-foreground mb-4 max-w-[580px]">
-            All components are carefully crafted to help position your product
-            as a professional tool, avoiding the generic template look.
-          </p>
-          <p className="text-muted-foreground mb-4 max-w-[640px] text-balance">
-            Unlike many libraries that rely on outdated CSS practices and old
-            dependencies, Launch UI is built with modern technologies and best
-            practices in mind.
-          </p>
-        </>
-      ),
-    },
-    {
-      question: 'Why exactly does it mean that "The code is yours"?',
-      answer: (
-        <>
-          <p className="text-muted-foreground mb-4 max-w-[580px]">
-            The basic version of Launch UI is open-source and free forever,
-            under a do-whatever-you-want license.
-          </p>
-          <p className="text-muted-foreground mb-4 max-w-[580px]">
-            The pro version that contains more components and options is a
-            one-time purchase that gives you lifetime access to all current and
-            future content. Use it for unlimited personal and commercial
-            projects - no recurring fees or restrictions.
-          </p>
-          <p className="text-muted-foreground mb-4 max-w-[580px]">
-            For complete details about licensing and usage rights, check out{" "}
-            <Link href="/pricing" className="text-foreground underline">
-              the pricing page
-            </Link>
-            .
-          </p>
-        </>
-      ),
-    },
-    {
-      question: "Are Figma files included?",
-      answer: (
-        <p className="text-muted-foreground mb-4 max-w-[580px]">
-          Yes! The complete Launch UI template is available for free on the{" "}
-          <Link
-            href="https://www.figma.com/community/file/1420131743903900629/launch-ui-landing-page-components-ui-kit"
-            className="text-foreground underline"
-          >
-            Figma community
-          </Link>
-          .
-        </p>
-      ),
-    },
-    {
-      question: "Can I get a discount?",
-      answer: (
-        <>
-          <p className="text-muted-foreground mb-4 max-w-[580px]">
-            Actually, yes! I&apos;m always acively looking for beta testers of
-            new features. If you are interested in exchanging feedback for a
-            discount, please contact me via{" "}
-            <a
-              href={siteConfig.links.email}
-              className="underline underline-offset-2"
-            >
-              email
-            </a>
-            .
-          </p>
-        </>
-      ),
-    },
-  ],
-  className,
-}: FAQProps) {
+export default function FAQ() {
   return (
-    <Section className={className}>
+    <Section id="faq">
       <div className="max-w-container mx-auto flex flex-col items-center gap-8">
-        <h2 className="text-center text-3xl font-semibold sm:text-5xl">
-          {title}
-        </h2>
-        {items !== false && items.length > 0 && (
-          <Accordion type="single" collapsible className="w-full max-w-[800px]">
-            {items.map((item, index) => (
-              <AccordionItem
-                key={index}
-                value={item.value || `item-${index + 1}`}
-              >
-                <AccordionTrigger>{item.question}</AccordionTrigger>
-                <AccordionContent>{item.answer}</AccordionContent>
-              </AccordionItem>
-            ))}
-          </Accordion>
-        )}
+        <div className="flex flex-col items-center gap-4 text-center">
+          <p className="text-brand text-sm font-semibold tracking-wider uppercase">FAQ</p>
+          <h2 className="text-center font-serif text-3xl font-semibold sm:text-5xl">
+            Questions &amp; Answers
+          </h2>
+        </div>
+        <Accordion type="single" collapsible className="w-full max-w-[800px]">
+          {faqItems.map((item, index) => (
+            <AccordionItem key={index} value={`item-${index + 1}`}>
+              <AccordionTrigger>{item.question}</AccordionTrigger>
+              <AccordionContent>
+                <p className="text-muted-foreground max-w-[640px] text-balance">
+                  {item.answer}
+                </p>
+              </AccordionContent>
+            </AccordionItem>
+          ))}
+        </Accordion>
       </div>
     </Section>
   );

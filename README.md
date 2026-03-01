@@ -1,99 +1,129 @@
-# 🚀 Launch UI – Next.js Website Components Template
+# Wags
 
-A comprehensive collection of production-ready website components built with Next.js, Shadcn/ui, and Tailwind CSS. Perfect for developers looking to quickly build modern, responsive websites with the power of shadcn/ui components.
+**Your right-hand man for fundamental hedge fund work.**
 
-[![Next.js](https://img.shields.io/badge/Next.js-15-black)](https://nextjs.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.1-blue)](https://tailwindcss.com/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue)](https://www.typescriptlang.org/)
-[![shadcn/ui](https://img.shields.io/badge/shadcn/ui-latest-black)](https://ui.shadcn.com/)
-
-<img src="https://launchuicomponents.com/preview.gif" alt="Launch UI components mockups" />
-
-> [!TIP]
-> **Tailwind v4 + React 19:**
-> Launch UI v2.0 adds full support for Tailwind v4, React 19 and Next.js 15.
-> If you're using Tailwind 3, a version that supports it is still maintained on a [separate branch](https://github.com/launch-ui/launch-ui/tree/tailwind-3).
-
-## 🚀 Quick Start
-
-1. Install dependencies:
-```bash
-npm install
-```
-
-2. Start the development server:
-```bash
-npm run dev
-```
-
-3. Open [http://localhost:3000](http://localhost:3000) to view your site
-
-## 📚 Resources
-
-- [Live Preview](https://launchuicomponents.com/preview)
-- [Documentation](https://www.launchuicomponents.com/docs/getting-started/introduction)
-
-## ✨ Features
-
-- 🎨 **Modern Design System**: Built on top of shadcn/ui, offering a clean and professional look
-- 📱 **Fully Responsive**: All components work perfectly across desktop, tablet, and mobile devices
-- ⚡ **Performance Optimized**: Leverages Next.js 14 features for optimal loading speed
-- 🌗 **Dark Mode Support**: Seamless light/dark mode switching with system preference detection
-- ♿ **Accessibility First**: WCAG compliant components for inclusive web experiences
-- 🎯 **SEO Optimized**: Built with best practices for search engine visibility
-
-## 🧱 Components
-
-### Included
-
-- **Navbar**: Modern navigation component with multiple variants including static and floating styles. Features dropdown menus, mobile responsiveness, and seamless dark mode support
-- **Hero**: Stunning hero sections with multiple variants including illustration-based layouts, glowing effects, and mobile app showcases. Built for strong first impressions and effective message delivery
-- **Items**: Flexible grid system for feature lists, pricing tables, and product showcases. Includes both default and branded variants with responsive layouts
-- **Logos**: Clean logo showcase component with static grid layout. Perfect for displaying brand partnerships and client logos with consistent styling
-- **FAQ**: Comprehensive FAQ component with expandable accordions. Features smooth animations and responsive design for optimal user experience
-- **Stats**: Versatile statistics display component with horizontal, tiles, and grid layouts. Perfect for showcasing statistics, big numbers, key metrics and data points
-- **CTA**: Powerful call-to-action component with multiple styles including box layouts and beam effects. Designed to create compelling sections that drive user engagement
-- **Footer**: Versatile footer with multiple layout variants including default, minimal, and multi-column styles. Perfect for organizing site information and links
-
-### In [Pro version](https://launchuicomponents.com/pricing)
-
-- **Bento Grid**: Advanced masonry-style grid system for creating visually appealing content arrangements. Perfect for showcasing features, products, or content in an elegant, card-based layout
-- **Feature**: Sophisticated feature showcase with flexible illustration placements and mockup displays. Includes multiple layout options while maintaining shadcn's consistent design language
-- **Social Proof**: Advanced social proof displays with masonry layouts, marquee animations, and clickable cards. Built for showcasing user feedback in engaging ways
-- **Tabs**: Fully customizable tabs with left, top, and bottom alignments. Built with accessibility in mind for seamless content organization
-- **Carousel**: Dynamic carousel component with multiple variants. Features smooth animations, responsive design, and customizable navigation controls
-- **Testimonials**: Comprehensive testimonials component with grid layouts, carousels, and static displays. Designed for beautiful, accessible customer feedback showcases
-
-## 🛠️ Tech Stack
-
-- **Framework**: [Next.js 15](https://nextjs.org/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **UI Components**: [shadcn/ui](https://ui.shadcn.com/)
-- **Language**: [TypeScript](https://www.typescriptlang.org/)
-- **Animations**: CSS animations and transitions
-- **Icons**: Lucide icons
-
-## 💡 Use Cases
-
-Launch UI was made for products that need a great-looking, conversion-optimized landing page that speaks to proffessional quality-oriented audiences.
-
-Perfect for building landing pages for:
-
-- 🛠️ **Developer Tools**: Present APIs, SDKs, CLI tools, and technical infrastructure products
-- 🤖 **AI-Powered Applications**: Showcase products made with AI, assistants, agents and automation tools
-- 💻 **SaaS Products**: Launch web applications, productivity tools, and business solutions
-- 📱 **Mobile Apps**: Promote iOS and Android applications with beautiful app showcases
-- 🚀 **Startup Products**: Perfect for indie hackers, solo founders, and technical startups
-- ⚡ **Technical Products**: Ideal for technical products, development tools, and programming software
-
-## 📝 License
-
-This repository is licensed under the [MIT License](https://github.com/launch-ui/launch-ui/blob/main/LICENSE.md).
+Wags is a free Claude plugin that brings deep domain expertise to research analysts, data scientists, and risk managers at fundamental hedge funds. It produces the work — reports, visualizations, insights — not tutorials on how to do it. And it gets smarter the more you use it.
 
 ---
 
-<p align="center">
-  <a href="https://launchuicomponents.com">Website</a> •
-  <a href="https://launchuicomponents.com/docs">Documentation</a> •
-  <a href="https://launchuicomponents.com/preview">Preview</a>
-</p>
+## What Wags Does
+
+Three core principles:
+
+1. **Do the work** — Portfolio analytics, risk decomposition, research model parsing. Wags ships output, not explanations.
+2. **Learn and remember** — Teach Wags your firm's specific process once. It encodes that knowledge as a persistent skill, command, or agent for every future session.
+3. **Cut through the noise** — AI moves fast. Wags curates what actually matters for hedge fund professionals: relevant tools, plugins, Claude features, and workflow improvements.
+
+---
+
+## Plugin Structure
+
+```
+.claude-plugin/
+├── commands/
+│   ├── wags.md              # Main entry point — talk to Wags
+│   ├── wags-remember.md     # Teach Wags something to remember
+│   └── wags-whats-new.md   # AI + finance discovery
+└── skills/
+    ├── portfolio-analytics/ # Returns, PnL, exposure, batting stats, attribution
+    ├── risk-analytics/      # Factor risk models, decomposition, factor PnL
+    ├── research-models/     # Parse and consolidate equity research models
+    ├── hedge-fund-viz/      # Financial data visualization and report composition
+    ├── wags-memory/         # Adaptive learning — encode firm-specific knowledge
+    └── ai-navigator/        # Plugin and tool discovery for hedge fund workflows
+```
+
+---
+
+## Commands
+
+| Command | Purpose |
+|---------|---------|
+| `/wags` | The main interface. Accept any request — Wags routes to the right skill automatically. |
+| `/wags-remember` | Teach Wags something to remember: model structures, conventions, workflows, calculation preferences. |
+| `/wags-whats-new` | All discovery — find plugins, tools, techniques, and AI developments relevant to your workflow. |
+
+---
+
+## Skills
+
+| Skill | What It Covers |
+|-------|----------------|
+| `portfolio-analytics` | Returns (simple and TWR), PnL aggregation, exposure metrics, batting stats, Sharpe/Sortino, Brinson attribution |
+| `risk-analytics` | Multi-factor risk models, systematic/idiosyncratic decomposition, factor PnL attribution, risk contribution by position |
+| `research-models` | Parse, understand, and consolidate equity research models — sector-agnostic, any archetype (EPS, three-statement, SOTP) |
+| `hedge-fund-viz` | Chart selection logic, five report composition templates, financial visualization conventions |
+| `wags-memory` | Encode firm-specific knowledge as persistent skills, commands, or agents — with domain validation before encoding |
+| `ai-navigator` | Three-layer discovery: live search, curated catalogs (X handles, newsletters, plugins), Claude feature awareness |
+
+---
+
+## Installing the Plugin
+
+**Claude Cowork:** Share the `.claude-plugin/` folder in a conversation — Wags appears as a one-click install.
+
+**Claude Desktop / Code:** Copy the plugin to your Claude directory:
+
+```bash
+cp -r .claude-plugin ~/.claude/plugins/wags
+```
+
+No configuration required. Run `/wags` and tell Wags what you need.
+
+---
+
+## Example Workflows
+
+**Portfolio analysis:**
+```
+/wags Show me how the portfolio performed this quarter, broken down by sector, with batting stats.
+```
+
+**Risk monitoring:**
+```
+/wags What's my current factor exposure? Highlight anything above 1.5 sigma.
+```
+
+**Research models:**
+```
+/wags Parse this DCF model and map the block structure.
+```
+
+**Teaching Wags your process:**
+```
+/wags-remember My fund uses time-weighted returns against SOD NAV for all performance calculations.
+```
+
+**Discovering tools:**
+```
+/wags-whats-new Are there any Claude plugins for working with Excel models?
+```
+
+---
+
+## Data Flexibility
+
+Wags works with whatever data you provide — files, databases, APIs, or clipboard content. No required integrations. See [CONNECTORS.md](.claude-plugin/CONNECTORS.md) for optional integrations with portfolio systems (Enfusion, Geneva, Advent), risk models (Wolfe QES, Barra, Axioma), and market data providers (Bloomberg, FactSet, Refinitiv).
+
+---
+
+## Landing Page
+
+This repository includes the Wags landing page built with Next.js.
+
+### Development
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) to view it.
+
+**Stack:** Next.js 16 · React 19 · Tailwind CSS 4 · TypeScript · shadcn/ui
+
+---
+
+## License
+
+[MIT](LICENSE.md) — free to use, modify, and distribute.

@@ -3,7 +3,7 @@ import "@/app/globals.css";
 import type { Metadata } from "next";
 
 import { ThemeProvider } from "@/components/contexts/theme-provider";
-import { inter } from "@/lib/fonts";
+import { inter, spectral } from "@/lib/fonts";
 
 import { siteConfig } from "../config/site";
 
@@ -15,21 +15,22 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.getStartedUrl),
   description: siteConfig.description,
   keywords: [
-    "Landing page template",
-    "Components",
-    "Shadcn",
-    "Next.js",
-    "React",
-    "Tailwind CSS",
-    "Radix UI",
+    "hedge fund",
+    "AI plugin",
+    "portfolio analytics",
+    "risk analytics",
+    "Claude plugin",
+    "financial modeling",
+    "open source",
+    "Hedgineer",
   ],
   authors: [
     {
-      name: "Mikolaj Dobrucki",
-      url: "https://mikolajdobrucki.com",
+      name: "Hedgineer",
+      url: "https://hedgineer.io",
     },
   ],
-  creator: "mikolajdobrucki",
+  creator: "hedgineer",
   openGraph: {
     type: "website",
     locale: "en_US",
@@ -51,7 +52,7 @@ export const metadata: Metadata = {
     title: siteConfig.name,
     description: siteConfig.description,
     images: [siteConfig.ogImage],
-    creator: "@mikolajdobrucki",
+    creator: "@hedgineer",
   },
   icons: {
     icon: "/favicon.svg",
@@ -66,7 +67,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" style={{ colorScheme: "dark" }} className="dark">
-      <body className={`${inter.className} bg-background antialiased`}>
+      <body
+        className={`${inter.variable} ${spectral.variable} font-sans bg-background text-foreground antialiased`}
+      >
         <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>

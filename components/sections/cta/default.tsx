@@ -1,62 +1,33 @@
-import { type VariantProps } from "class-variance-authority";
-import { ReactNode } from "react";
+import { ArrowRightIcon } from "lucide-react";
 
-import { siteConfig } from "@/config/site";
-import { cn } from "@/lib/utils";
-
-import { Button, buttonVariants } from "../../ui/button";
+import { Button } from "../../ui/button";
 import Glow from "../../ui/glow";
 import { Section } from "../../ui/section";
 
-interface CTAButtonProps {
-  href: string;
-  text: string;
-  variant?: VariantProps<typeof buttonVariants>["variant"];
-  icon?: ReactNode;
-  iconRight?: ReactNode;
-}
-
-interface CTAProps {
-  title?: string;
-  buttons?: CTAButtonProps[] | false;
-  className?: string;
-}
-
-export default function CTA({
-  title = "Start building",
-  buttons = [
-    {
-      href: siteConfig.getStartedUrl,
-      text: "Get Started",
-      variant: "default",
-    },
-  ],
-  className,
-}: CTAProps) {
+export default function CTA() {
   return (
-    <Section className={cn("group relative overflow-hidden", className)}>
-      <div className="max-w-container relative z-10 mx-auto flex flex-col items-center gap-6 text-center sm:gap-8">
-        <h2 className="max-w-[640px] text-3xl leading-tight font-semibold sm:text-5xl sm:leading-tight">
-          {title}
-        </h2>
-        {buttons !== false && buttons.length > 0 && (
-          <div className="flex justify-center gap-4">
-            {buttons.map((button, index) => (
-              <Button
-                key={index}
-                variant={button.variant || "default"}
-                size="lg"
-                asChild
-              >
-                <a href={button.href}>
-                  {button.icon}
-                  {button.text}
-                  {button.iconRight}
-                </a>
-              </Button>
-            ))}
-          </div>
-        )}
+    <Section className="group relative overflow-hidden">
+      <div className="max-w-container relative z-10 mx-auto flex flex-col items-center gap-8 text-center">
+        {/* Enterprise CTA */}
+        <div className="glass-3 rounded-2xl p-8 sm:p-12 max-w-[800px] w-full mb-8">
+          <p className="text-brand text-sm font-semibold tracking-wider uppercase mb-4">
+            Enterprise
+          </p>
+          <h3 className="text-2xl font-semibold sm:text-3xl mb-4">
+            Ready to take it to the next level?
+          </h3>
+          <p className="text-muted-foreground max-w-[600px] mx-auto mb-6 text-balance">
+            Connect with the Hedgineer team to learn how their enterprise offering can help you build a bolder enterprise-wide AI strategy,
+            fully equipped with a custom AI platform, usage analytics, and AI-native dashboards on desktop and mobile.
+          </p>
+          <Button variant="glow" size="lg" asChild>
+            <a href="mailto:info@hedgineer.io?subject=Connect%20with%20Hedgineer">
+              Connect with Hedgineer
+              <ArrowRightIcon className="ml-2 size-4" />
+            </a>
+          </Button>
+        </div>
+
       </div>
       <div className="absolute top-0 left-0 h-full w-full translate-y-[1rem] opacity-80 transition-all duration-500 ease-in-out group-hover:translate-y-[-2rem] group-hover:opacity-100">
         <Glow variant="bottom" />
